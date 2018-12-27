@@ -2,4 +2,4 @@
 [1. Software Requirements](https://github.com/KorkinLab/DUSC/wiki/Software-Requirements)   
 [2. Setup Theano for GPUs](https://github.com/KorkinLab/DUSC/wiki/Setup-Theano-for-GPUs)   
 [3. How to use DUSC](https://github.com/KorkinLab/DUSC/wiki/How-to-use-DUSC)   
-[4. Support](https://github.com/KorkinLab/DUSC/wiki/Support)   
+[5. Support](https://github.com/KorkinLab/DUSC/wiki/Support)   
