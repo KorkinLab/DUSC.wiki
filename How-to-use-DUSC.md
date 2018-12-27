@@ -1,3 +1,4 @@
+DUSC uses DAWN and EM to generate cell clusters from the scRNA-seq data. The steps to use DUSC are listed below.  
 1. The scRNA-seq data should be in a **Cell x Gene** matrix, where Cells are the rows and Genes are the columns.   
 2. The matrix values can be of counts or one of the four RNA-seq expression units (RPM, TPM, FPKM and RPKM).  
 **Note**: Log normalized values should not be used.   
