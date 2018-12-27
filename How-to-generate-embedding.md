@@ -6,7 +6,7 @@ An additional script is provided to generate 2D embedding of the scRNA-seq data 
 **Note**: Log normalized values should not be used.   
 3. Perform any necessary filtering of cells based on your quality criteria.    
 4. Remove all row and column labels, only the numerical matrix should be present and saved as a comma-separated values (CSV) file.   
-5. Generate embedding: `python visualizer.py <path to input csv file>`.
+5. Generate embedding: `python visualizer.py <path to data csv file>`.
 
 #### For DAWN features
 1. Unlike scRNA-seq data, no additional steps are required.
