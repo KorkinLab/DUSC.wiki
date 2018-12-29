@@ -18,9 +18,9 @@ b. Click the _Explorer_ button on the right
 c. In the _Preprocess_ tab, select _Open file…_   
 d. In the file browser popup, at the bottom select _Files of type: CSV data files_   
 e. Navigate to the DAWN output path and choose the output csv file 
-2. Select the _Cluster_ tab and there are three options to generate clusters:   
-i. If there is no expectation for the no. of clusters: hit _Start_ and EM selects an appropriate no. of clusters and the  assignments are generated.   
-ii. If there is some expectation for the no. of clusters: then the no. of true clusters can be approximated. For this, click on the EM textbox and in the `maximumNumberOfClusters` field enter the required value.   
-iii. If the no. of clusters is accurately known: then click on the EM textbox and in the `numClusters` field enter the required value.   
+2. Select the _Cluster_ tab and there are two options to generate clusters:   
+i. If there is no expectation for the no. of clusters: hit _Start_ and EM selects the no. of clusters based on cross-validation and the  assignments are generated.   
+ii. If there is some expectation for the no. of clusters [(more details here)](https://github.com/KorkinLab/DUSC/wiki/How-to-generate-embedding): then click on the EM textbox and in the `numClusters` field enter the required value.      
+
     
 **Note**: For faster computation of the clusters, click on the EM textbox and in the `numExecutionSlots` field enter the no. of available CPU cores.
