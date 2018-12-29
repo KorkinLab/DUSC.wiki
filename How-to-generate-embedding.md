@@ -13,7 +13,11 @@ An additional script is provided to generate 2D embedding of the scRNA-seq data 
 2. To generate embedding: `python visualizer.py <path to latent features csv file>`.
 
 
-#### Output from the visualizer
+#### Outputs for the embedding
 Two files are created after the visualizer completes.
 1. A CSV file which contains the (X, Y) coordinates for the samples. This file is named similar to the input file but has the suffix: `2d_coord`.   
 2. A TIF image containing the plot for the embedding. This file is also named similar to the input file but has the suffix: `2d_viz`.   
+
+
+#### Using an embedding to generate EM clustering
+Typically, a 2D embedding contains some cell clusters with good separation. This number of clusters in the embedding can be used as `numClusters` for EM clustering.   
